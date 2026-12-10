@@ -1,0 +1,21 @@
+{
+  "question": "What's the best study place on campus?",
+  "options": [
+    {
+      "name": "Library",
+      "votes": 5
+    },
+    {
+      "name": "Student Centre",
+      "votes": 2
+    },
+    {
+      "name": "Computer Lab",
+      "votes": 4
+    },
+    {
+      "name": "Home",
+      "votes": 3
+    }
+  ]
+}
